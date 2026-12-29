@@ -68,6 +68,12 @@ is playable in German and English. Download the package for Windows or Linux fro
 `trinitas.exe` or `trinitas.x86_64`. The program is not signed, so Windows may ask you to confirm. Feedback is welcome in the
 [issues](../../issues/new/choose).
 
-## Lizenzen
+## Was du mit dem Spiel darfst
 
-Die Lizenzen der verwendeten Fremdinhalte (Godot, LimboAI, Schriften, Klänge) liegen jedem Paket im Ordner `licenses` bei.
+Du darfst Trinitas kostenlos spielen und Videos, Streams und Bilder davon zeigen. Verändern oder verkaufen darfst du es nicht.
+
+*You may play Trinitas for free and show videos, streams and pictures of it. You may not modify or sell it.*
+
+## Lizenzen der Fremdinhalte
+
+Die Lizenzen der verwendeten Fremdinhalte (Godot, LimboAI, Schriften, Klänge) liegen jedem Paket im Ordner `licenses` bei. Für diese Teile gelten ihre eigenen Bedingungen.
