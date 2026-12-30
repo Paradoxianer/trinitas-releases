@@ -6,7 +6,7 @@ ihn. Die Tore sind bewacht, Tag und Nacht. Und du hast einen Korb, ein Seil und 
 ![Paulus wird nachts in einem Korb an der Stadtmauer von Damaskus hinabgelassen](media/flucht-im-korb.jpg)
 
 Trinitas ist ein Abenteuer- und Schleichspiel im Comicstil in den Städten der Apostelgeschichte. Ohne Kampf: Du lenkst ab, versteckst, verkleidest,
-knüpfst Seile und fragst um Hilfe. Sieben Kapitel sind spielbar, auf Deutsch und Englisch.
+knüpfst Seile und fragst um Hilfe. Acht Kapitel sind spielbar, auf Deutsch und Englisch.
 
 Hier liegen die Testversionen zum Herunterladen. Der Quellcode ist nicht dabei.
 
